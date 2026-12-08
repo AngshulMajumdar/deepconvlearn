@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "deepconvlearn: Deep Convolutional Transform Learning and Deep Convolutional Dictionary Learning for PyTorch and TensorFlow"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Majumdar
+    given-names: Angshul
+    email: angshul@iiitd.ac.in
+    affiliation: "Indraprastha Institute of Information Technology Delhi"
+keywords:
+  - transform learning
+  - dictionary learning
+  - convolutional sparse coding
+  - implicit differentiation
+  - PyTorch
+  - TensorFlow
+preferred-citation:
+  type: conference-paper
+  title: "Deep Convolutional Transform Learning"
+  authors:
+    - family-names: Maggu
+      given-names: Jyoti
+    - family-names: Majumdar
+      given-names: Angshul
+    - family-names: Chouzenoux
+      given-names: Emilie
+    - family-names: Chierchia
+      given-names: Giovanni
+  collection-title: "Neural Information Processing (ICONIP 2020)"
+  collection-type: proceedings
+  volume: 1333
+  start: 300
+  end: 307
+  publisher:
+    name: Springer
+  year: 2020
+  doi: "10.1007/978-3-030-63823-8_35"
